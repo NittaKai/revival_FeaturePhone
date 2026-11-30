@@ -1,0 +1,2 @@
+# revival_FeaturePhone
+自分と今後の受験生の為のなるべく娯楽を消したガラホ
