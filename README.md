@@ -17,7 +17,7 @@
 |Newhaven Display Intl|NHD-2.4-240320DA-CTXN|¥2,456|国内存在|TFT、ねじれマネティック。|
 |YAGEO|AC0603FR-0710KL|激安|国内|抵抗器|
 ||GCM155R71H104KE02D||||
-||||||
+||GRM187R61A226ME15D||||
 ||||||
 ||||||
 ||||||
